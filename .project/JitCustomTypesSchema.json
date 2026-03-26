@@ -1,0 +1,119 @@
+{
+  "exportedBy": null,
+  "bundleHash": null,
+  "version": "1.0.0.0",
+  "jitAssemblyCompilerCommands": [
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 1,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|guQHS58iqiqn9oXTgF2RsI6STAVgPbJZKHs1XjnR8",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Phone",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "price",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "storage",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|lqwwNzV14dRruTxMzhB3VJrkx6yncu6fcS9PAEpE",
+        "assemblyName": "Studio.Generated.TypedDataTable1"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 2,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|guQHS58iqiqn9oXTgF2RsI6STAVgPbJZKHs1XjnR8",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "Phone",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "price",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "storage",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable2",
+        "hash": "NExtractDataGeneric`1_1|DataTable|lqwwNzV14dRruTxMzhB3VJrkx6yncu6fcS9PAEpE",
+        "assemblyName": "Studio.Generated.TypedDataTable2"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 3,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|hVRu4Gl7iYy261Hq0JW2qcGdDR8eVm6p7NEo4CesI0",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "phone",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "price",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "storage",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable3",
+        "hash": "NExtractDataGeneric`1_1|DataTable|L7gYO9lCdEBHBu8JBgCw9ZkRilBu1R7R3yuPfqCsWk",
+        "assemblyName": "Studio.Generated.TypedDataTable3"
+      }
+    },
+    {
+      "providerName": "TypedDataTable",
+      "typedDataTableDto": {
+        "id": 4,
+        "idRef": "NExtractDataGeneric`1_1",
+        "hash": "NExtractDataGeneric`1_1|DataTable|hVRu4Gl7iYy261Hq0JW2qcGdDR8eVm6p7NEo4CesI0",
+        "dataType": "System.Data.DataTable, System.Data.Common",
+        "columns": [
+          {
+            "columnName": "phone",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "price",
+            "dataType": "System.String, System.Private.CoreLib"
+          },
+          {
+            "columnName": "storage",
+            "dataType": "System.String, System.Private.CoreLib"
+          }
+        ]
+      },
+      "entityAssemblyKey": {
+        "name": "Studio.Generated.TypedDataTable4",
+        "hash": "NExtractDataGeneric`1_1|DataTable|L7gYO9lCdEBHBu8JBgCw9ZkRilBu1R7R3yuPfqCsWk",
+        "assemblyName": "Studio.Generated.TypedDataTable4"
+      }
+    }
+  ]
+}

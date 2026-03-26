@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Explore Pluspoco x4 pro…",
+  "Type": "Element",
+  "Id": "t6cpHu1hj0OSlvuW5QMcaw",
+  "Reference": "ZqrB9Rg-9UaFyODb1ZYJUg/t6cpHu1hj0OSlvuW5QMcaw",
+  "ParentRef": "ZqrB9Rg-9UaFyODb1ZYJUg/nx_l26kgOEevNOfwOAKpMg",
+  "Created": "2026-03-23T13:39:50.1581815Z",
+  "Updated": "2026-03-23T13:39:50.1581815Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.1.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.12.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="J4VQbnzz2k2ZTGD_VGC7Yg" Reference="ZqrB9Rg-9UaFyODb1ZYJUg/eHclB2mpnEaLPxm0JmCMaw" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="flipkart.com" CVScreenId="ada0c5fb-b942-4be3-9a74-4238093d28f5" CvElementArea="231, 254, 1104, 56" CvType="InputBox" DesignTimeRectangle="301, 258, 1027, 50" ElementType="InputBox" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl tag='INPUT' /&gt;" Guid="140ce499-c18d-486d-9319-f9bcf61988e0" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Online Shopping Site for Mobiles, Electronics, Furniture, Grocery, Lifestyle, Books &amp;amp; More. Best Offers!' /&gt;" SearchSteps="Selector, CV" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="7bee715e-bca5-4925-a314-0507a4e91456" CvElementArea="221, 175, 168, 60" CvTextArea="285, 195, 61, 20" CvTextArgument="Flipkart" CvType="Button" DesignTimeRectangle="287, 194, 58, 22" ElementType="Icon" FullSelectorArgument="&lt;webctrl src='https://rukminim2.flixcart.com/fk-p-flap/92/36/image/31f7e3af490c225f.png?q=90' tag='IMG' /&gt;" Guid="74548d43-fdb4-4016-a682-f849f4e871fe" SearchSteps="Selector, CV" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="d0e2322caaa4f6e038ae64c20c173bed.jpg" xmlns="">00tX7ftW9v0q2ljTMZDeHXA</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">TypeInto</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>
